@@ -6,7 +6,7 @@
 <tr>
 <td width="50%">
 
-**[airpor.ir](https://airpor.ir)**: Archives Tehran's Imam Khomeini Airport flight board every 10 minutes, matches flights to the aircraft that flew them using ADS-B data from adsb.lol, AirLabs, Flightradar24 and Flightera, and turns it into live delay analytics by airline, route and hour, with RSS feeds and a Telegram channel.
+**[airpor.ir](https://airpor.ir)**: Archives Tehran's Imam Khomeini Airport flight board every 10 minutes, matches flights to the aircraft that flew them using ADS-B data, and turns it into live delay analytics by airline, route and hour, with RSS feeds and a Telegram channel.
 
 </td>
 <td width="50%">
@@ -67,6 +67,18 @@
 <td width="50%">
 
 **[@ghWATCHRbot](https://t.me/ghWATCHRbot)**: Telegram alerts when someone stars, forks, follows or unfollows you on GitHub. Runs on a single Cloudflare Worker.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**[@MATHxxxxxBOT](https://t.me/MATHxxxxxBOT)**: Inline calculator for any Telegram chat: type `@MATHxxxxxBOT 2*(3+4)` and send `2*(3+4) = 14`. Handles functions, percentages, degrees and Persian digits.
+
+</td>
+<td width="50%">
+
+**[@outofmilkbot](https://t.me/outofmilkbot)**: Telegram reminders from plain sentences like `standup every weekday at 9:30`, in English and Persian, with repeats and snooze. No LLM, just a rule-based parser on a Cloudflare Worker.
 
 </td>
 </tr>
