@@ -6,7 +6,7 @@
 <tr>
 <td width="50%">
 
-**[airpor.ir](https://airpor.ir)**: Delay stats for Tehran's Imam Khomeini Airport, built from an open archive of its flight board read every 10 minutes, with RSS feeds and a live Telegram channel.
+**[airpor.ir](https://airpor.ir)**: The missing memory of Tehran's Imam Khomeini Airport, whose own flight board forgets every flight once it leaves. Archives the board every 10 minutes, matches flights to the aircraft that flew them, and turns it all into a live analytics site (airline league tables, route and hour heatmaps, how honest delay announcements are), RSS feeds for every flight, airline and airport, and a Telegram channel. The archive is preserved on the Internet Archive, Software Heritage and Zenodo.
 
 </td>
 <td width="50%">
