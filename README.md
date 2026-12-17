@@ -27,20 +27,13 @@
 </td>
 <td width="50%">
 
-**[LinkedIn RTL Resolver](https://chromewebstore.google.com/detail/linkedin-rtl-resolver/iiknkjjldkkedecinnffogcmojimbbfo)**: Fixes Persian/Arabic right-to-left direction and typography on LinkedIn.
+**[LinkedIn Farsi](https://chromewebstore.google.com/detail/linkedin-farsi/mmchdbjmkhbbhnbblbpllcempffngood)**: Fixes Persian and Arabic posts on LinkedIn: right-to-left direction, a proper Persian font and Persian digits.
 
-![1.19K installs](https://img.shields.io/badge/installs-1.19K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![2.34K installs](https://img.shields.io/badge/installs-2.34K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**[LinkedIn Farsi](https://chromewebstore.google.com/detail/linkedin-farsi/mmchdbjmkhbbhnbblbpllcempffngood)**: Shows Persian posts on LinkedIn the way they should look: right-aligned, in a proper Persian font, with Persian digits.
-
-![1.15K installs](https://img.shields.io/badge/installs-1.15K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-
-</td>
 <td width="50%">
 
 **[CIDR Match: IP Range Checker](https://chromewebstore.google.com/detail/cidr-match-%E2%80%94-ip-range-che/pceglhjlcjljcbbdjphejdajiaiicgnc)**: Shows whether each connection's IP matches your custom CIDR ruleset, and color-codes the toolbar icon.
@@ -48,8 +41,6 @@
 ![1.19K installs](https://img.shields.io/badge/installs-1.19K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 **[Rikord](https://chromewebstore.google.com/detail/rikord/lmigepegjclcmlohaahiejfmanhfbbim)**: Records any browser tab with one click.
@@ -57,25 +48,25 @@
 ![450 installs](https://img.shields.io/badge/installs-450-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 **[@mkdwBot](https://t.me/mkdwBot)**: Paste Markdown or a long ChatGPT answer and get it back as a native Telegram rich message, with headings, tables, code and math.
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 **[@ghWATCHRbot](https://t.me/ghWATCHRbot)**: Telegram alerts when someone stars, forks, follows or unfollows you on GitHub. Runs on a single Cloudflare Worker.
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 **[@MATHxxxxxBOT](https://t.me/MATHxxxxxBOT)**: Inline calculator for any Telegram chat: type `@MATHxxxxxBOT 2*(3+4)` and send `2*(3+4) = 14`. Handles functions, percentages, degrees and Persian digits.
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 **[@outofmilkbot](https://t.me/outofmilkbot)**: Telegram reminders from plain sentences like `standup every weekday at 9:30`, in English and Persian, with repeats and snooze. No LLM, just a rule-based parser on a Cloudflare Worker.
