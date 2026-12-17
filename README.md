@@ -36,7 +36,7 @@
 <tr>
 <td width="50%" valign="top">
 
-**[CIDR Match: IP Range Checker](https://chromewebstore.google.com/detail/cidr-match-%E2%80%94-ip-range-che/pceglhjlcjljcbbdjphejdajiaiicgnc)**: Shows whether each connection's IP matches your custom CIDR ruleset, and color-codes the toolbar icon.
+**[CIDR Match: IP Range Checker](https://chromewebstore.google.com/detail/cidr-match-%E2%80%94-ip-range-che/pceglhjlcjljcbbdjphejdajiaiicgnc)**: Shows whether each connection's IP matches your custom CIDR ruleset, and color-codes the toolbar icon. Handy for checking split-tunnel VPN routes, firewall allowlists or CDN ranges, all matched locally in your browser.
 
 ![1.19K installs](https://img.shields.io/badge/installs-1.19K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
