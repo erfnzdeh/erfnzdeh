@@ -69,13 +69,13 @@
 **[@ghWATCHRbot](https://t.me/ghWATCHRbot)**: Telegram alerts when someone stars, forks, follows or unfollows you on GitHub. Runs on a single Cloudflare Worker.
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 **[@MATHxxxxxBOT](https://t.me/MATHxxxxxBOT)**: Inline calculator for any Telegram chat: type `@MATHxxxxxBOT 2*(3+4)` and send `2*(3+4) = 14`. Handles functions, percentages, degrees and Persian digits.
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 **[@outofmilkbot](https://t.me/outofmilkbot)**: Telegram reminders from plain sentences like `standup every weekday at 9:30`, in English and Persian, with repeats and snooze. No LLM, just a rule-based parser on a Cloudflare Worker.
