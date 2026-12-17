@@ -6,7 +6,7 @@
 <tr>
 <td width="50%">
 
-**[airpor.ir](https://airpor.ir)**: Archives Tehran's Imam Khomeini Airport flight board every 10 minutes and turns it into live delay analytics by airline, route and hour, with RSS feeds and a Telegram channel.
+**[airpor.ir](https://airpor.ir)**: Archives Tehran's Imam Khomeini Airport flight board every 10 minutes, matches flights to the aircraft that flew them using ADS-B data from adsb.lol, AirLabs, Flightradar24 and Flightera, and turns it into live delay analytics by airline, route and hour, with RSS feeds and a Telegram channel.
 
 </td>
 <td width="50%">
