@@ -43,7 +43,7 @@
 </td>
 <td width="50%">
 
-**[Rikord](https://chromewebstore.google.com/detail/rikord/lmigepegjclcmlohaahiejfmanhfbbim)**: Records any browser tab with one click.
+**[Rikord](https://chromewebstore.google.com/detail/rikord/lmigepegjclcmlohaahiejfmanhfbbim)**: Records any browser tab with one click. Saves straight to your Downloads folder with a clear name, and can mix in your microphone, follow your Google Meet mute and record WebM or MP4. Nothing is uploaded and there's no account to make.
 
 ![450 installs](https://img.shields.io/badge/installs-450-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
