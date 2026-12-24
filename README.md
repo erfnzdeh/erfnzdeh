@@ -22,14 +22,14 @@
 
 **[Letterboxd Toolkit](https://chromewebstore.google.com/detail/letterboxd-toolkit/foidejhgcbffeikhjgjfmnbimddjmjhl)**: Turns your Letterboxd diary into a full stats page about your cinema taste.
 
-![1.65K installs](https://img.shields.io/badge/installs-1.65K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![2.11K installs](https://img.shields.io/badge/installs-2.11K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 **[LinkedIn Farsi](https://chromewebstore.google.com/detail/linkedin-farsi/mmchdbjmkhbbhnbblbpllcempffngood)**: Fixes Persian and Arabic posts on LinkedIn: right-to-left direction, a proper Persian font and Persian digits.
 
-![2.34K installs](https://img.shields.io/badge/installs-2.34K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![3.13K installs](https://img.shields.io/badge/installs-3.13K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
 </tr>
@@ -38,14 +38,14 @@
 
 **[CIDR Match: IP Range Checker](https://chromewebstore.google.com/detail/cidr-match-%E2%80%94-ip-range-che/pceglhjlcjljcbbdjphejdajiaiicgnc)**: Shows whether each connection's IP matches your custom CIDR ruleset, and color-codes the toolbar icon. Handy for checking split-tunnel VPN routes, firewall allowlists or CDN ranges, all matched locally in your browser.
 
-![1.19K installs](https://img.shields.io/badge/installs-1.19K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![1.57K installs](https://img.shields.io/badge/installs-1.57K-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 **[Rikord](https://chromewebstore.google.com/detail/rikord/lmigepegjclcmlohaahiejfmanhfbbim)**: Records any browser tab with one click. Saves straight to your Downloads folder with a clear name, and can mix in your microphone, follow your Google Meet mute and record WebM or MP4. Nothing is uploaded and there's no account to make.
 
-![450 installs](https://img.shields.io/badge/installs-450-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![839 installs](https://img.shields.io/badge/installs-839-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 </td>
 </tr>
